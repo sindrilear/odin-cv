@@ -1,0 +1,83 @@
+html, body, #root {
+    margin: 0;
+    padding: 0;
+    background-color: #736372;
+    height: 100%;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif
+}
+
+.projectWrapper {
+    display:flex;
+    gap:100px;
+    height: 100%;
+    align-items:center;
+
+}
+
+.inputs {
+    display:flex;
+    flex-direction:column;
+    background-color: white;
+    height:100%;
+    flex: 0 1 20%;
+}
+
+.personalWrapper {
+    display:flex;
+    flex-direction:column;
+    padding: 10px;
+}
+
+.professionalWrapper {
+    display:flex;
+    flex-direction:column;
+    padding: 10px;
+}
+
+.educationWrapper {
+    display:flex;
+    flex-direction:column;
+    padding: 10px;
+}
+
+.skillsWrapper {
+    display:flex;
+    flex-direction:column;
+    padding: 10px;
+}
+
+.cv {
+    background-color: white;
+    flex: 1;
+    padding: 50px;
+    box-shadow: rgba(240, 46, 170, 0.4) 5px 5px, rgba(240, 46, 170, 0.3) 10px 10px, rgba(240, 46, 170, 0.2) 15px 15px, rgba(240, 46, 170, 0.1) 20px 20px, rgba(240, 46, 170, 0.05) 25px 25px;
+    max-height:80%;
+    max-width: 800px;
+    align-items:center;
+    overflow-y:auto;
+}
+
+header {
+    display:flex;
+    flex-direction: column;
+    margin: 0px;
+    padding: 0px;
+    border-bottom: solid 2px black;
+}
+
+.positionInfo, .educationInfo {
+    display:flex;
+    justify-content:space-between
+}
+
+.cvExperience {
+    border-bottom: solid 2px black;
+}
+
+.cvEducation {
+        border-bottom: solid 2px black;
+}
+
+h1 {
+    color: #8800D6;
+}
